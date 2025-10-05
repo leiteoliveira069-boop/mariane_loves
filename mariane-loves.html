@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Mariane Loves — Carta pra Ariane</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg1:#0b0310; --bg2:#2b0b23; --accent:#a12b3a; --soft:#6b2f6a; --glass: rgba(255,255,255,0.04);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{height:100%}
+  body{
+    background: radial-gradient(1200px 600px at 10% 20%, rgba(107,47,106,0.12), transparent 8%),
+                radial-gradient(900px 400px at 90% 80%, rgba(161,43,58,0.08), transparent 8%),
+                linear-gradient(180deg,var(--bg1), var(--bg2) 60%);
+    color:#eee;font-family:'Inter',system-ui,Arial;-webkit-font-smoothing:antialiased;
+    overflow:hidden;display:flex;align-items:center;justify-content:center;padding:28px;
+  }
+  .card{width:min(980px,96vw);max-height:92vh;background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:18px;box-shadow:0 10px 50px rgba(0,0,0,0.6);padding:28px;position:relative;overflow:hidden;display:grid;grid-template-columns:1fr 360px;gap:20px;}
+  .letter{padding:28px;backdrop-filter: blur(4px);border-radius:12px;background: linear-gradient(180deg, rgba(0,0,0,0.12), rgba(0,0,0,0.06));overflow:auto;position:relative;}
+  .title{font-family:'Great Vibes', cursive;font-size:44px;letter-spacing:1px;color:var(--soft);margin-bottom:8px;display:flex;align-items:center;gap:12px;}
+  .subtitle{color:#d9cbd6;font-size:13px;margin-bottom:20px}
+  .lines{font-size:18px;line-height:1.7;color:#f3e9ef;padding-right:6px}
+  .highlight{color:var(--accent);font-weight:600;}
+  .side{padding:18px;border-radius:12px;background: linear-gradient(180deg, rgba(255,255,255,0.02), transparent);display:flex;flex-direction:column;gap:14px;align-items:stretch;}
+  .mini-title{font-weight:600;color:#f1e9f2;font-size:14px;margin-bottom:6px}
+  .songs{display:flex;flex-direction:column;gap:8px}
+  .song{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:10px;background:var(--glass);cursor:pointer;border:1px solid rgba(255,255,255,0.02);transition:transform .18s ease, box-shadow .18s;}
+  .song:hover{transform:translateY(-6px);box-shadow:0 14px 30px rgba(107,47,106,0.15)}
+  .dot{width:10px;height:10px;border-radius:50%;background:var(--accent);flex:0 0 10px}
+  .controls{display:flex;gap:10px;align-items:center;justify-content:space-between}
+  .btn{padding:10px 14px;border-radius:12px;background:linear-gradient(180deg,var(--accent), #7f1f2a);color:#fff;font-weight:600;border:none;cursor:pointer;box-shadow:0 8px 18px rgba(161,43,58,0.18)}
+  .ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:#f2e9f2}
+  .short-lines{margin-top:6px;display:flex;flex-direction:column;gap:8px}
+  .quote{padding:10px;border-radius:10px;background:linear-gradient(90deg, rgba(107,47,106,0.06), rgba(161,43,58,0.02));font-size:14px;color:#ffecf0;border:1px solid rgba(255,255,255,0.02)}
+  .float-layer{position:absolute;inset:0;pointer-events:none;z-index:1}
+  .heart, .spider{position:absolute;opacity:0.95;transform-origin:center;will-change:transform,opacity;}
+  @keyframes floaty {0%{transform:translateY(0) rotate(0deg); opacity:0.95}50%{transform:translateY(-60px) rotate(8deg); opacity:1}100%{transform:translateY(0) rotate(-3deg); opacity:0.95}}
+  @keyframes driftRight {0%{transform:translateX(0) rotate(0deg)}50%{transform:translateX(40px) rotate(12deg)}100%{transform:translateX(0) rotate(0deg)}}
+  .footer{margin-top:12px;padding-top:8px;border-top:1px dashed rgba(255,255,255,0.03);font-size:13px;color:#d8cfe0;opacity:.9;display:flex;justify-content:space-between;align-items:center}
+  @media (max-width:920px){.card{grid-template-columns:1fr;max-height:unset}.side{order:2}}
+</style>
+</head>
+<body>
+  <div class="card" role="main" aria-label="Mariane Loves — Carta pra Ariane">
+    <div class="float-layer" id="floatLayer" aria-hidden="true"></div>
+
+    <main class="letter" role="article" aria-labelledby="title">
+      <div style="position:relative;z-index:2">
+        <div class="title" id="title">
+          <div class="spider" style="width:58px;height:58px;">
+            <svg viewBox="0 0 24 24" width="38" height="38" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="12" cy="12" r="10" fill="black" opacity=".15"/>
+              <path d="M12 3v4M6.6 5.6l2.6 2.6M3 12h4M5.6 17.4l2.6-2.6M12 21v-4M17.4 18.4l-2.6-2.6M21 12h-4M18.4 6.6l-2.6 2.6" stroke="#f6e9f0" stroke-width="1.2" stroke-linecap="round"/>
+              <circle cx="12" cy="12" r="2" fill="#a12b3a"/>
+            </svg>
+          </div>
+          <div>
+            Mariane Loves
+            <div class="subtitle">para Ariane — uma carta que pulsa</div>
+          </div>
+        </div>
+
+        <div class="lines" id="mainText">
+          <p>Ariane,</p>
+          <p>às vezes tudo fica quieto e eu só penso em você — no seu jeito que ilumina as coisas mais sombrias dentro de mim. Eu sei que a vida insiste em ser complicada, mas quando penso em nós, tudo encontra sentido. Você é abrigo e faísca, calma e tempestade.</p>
+          <p>Eu te amo de um jeito que é simples e ao mesmo tempo absurdo: aquilo que cabe nas pequenas coisas — um olhar, um silêncio dividido, uma música que só a gente reconhece. Eu quero estar ao seu lado nas estradas boas e nas quebradas, nas noites de sol e nas madrugadas em que tudo parece pesado.</p>
+          <p class="highlight">Você é minha escolha todos os dias. Ariane, eu te amo.</p>
+          <p>Com toda a minha estranheza e com toda a minha verdade,<br><strong>Marcelo</strong></p>
+        </div>
+
+        <div class="footer" style="margin-top:18px">
+          <div style="display:flex;gap:10px;align-items:center">
+            <div class="icon-spider" aria-hidden="true" style="width:18px;height:18px;border-radius:50%;background:linear-gradient(180deg,#111,#333)"></div>
+            <small>Mariane Loves — carta digital</small>
+          </div>
+          <small style="opacity:.8">Abraço apertado — este site é só nosso.</small>
+        </div>
+      </div>
+    </main>
+
+    <aside class="side" aria-label="Controles e músicas">
+      <div>
+        <div class="mini-title">Música de abertura</div>
+        <div style="display:flex;gap:10px;align-items:center">
+          <!-- Embedded YouTube player (this is the "This I Love" video). Autoplay may be blocked by browsers. -->
+          <iframe id="ytMain" width="220" height="124" src="https://www.youtube.com/embed/aOkiG53ituQ?rel=0&enablejsapi=1" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen style="border-radius:10px"></iframe>
+          <div style="display:flex;flex-direction:column;gap:8px">
+            <button class="btn" id="playBtn">▶ Tocar / Pausar</button>
+            <button class="btn ghost" id="openVideo">Abrir no YouTube</button>
+          </div>
+        </div>
+        <small style="display:block;margin-top:8px;color:#decfe1;opacity:.9">Se o som não tocar automaticamente, clique em <strong>Tocar</strong> ou abra o vídeo no YouTube.</small>
+      </div>
+
+      <div>
+        <div class="mini-title">Nossas músicas</div>
+        <div class="songs">
+          <!-- Direct YouTube links -->
+          <div class="song" onclick="openUrl('https://www.youtube.com/watch?v=aOkiG53ituQ')">
+            <div class="dot"></div>
+            <div><div><strong>This I Love — Guns N' Roses</strong></div><small>abrir no YouTube</small></div>
+          </div>
+
+          <div class="song" onclick="openUrl('https://www.youtube.com/watch?v=l08Zw-RY__Q')">
+            <div class="dot"></div>
+            <div><div><strong>Wildflower — Billie Eilish</strong></div><small>abrir no YouTube</small></div>
+          </div>
+
+          <div class="song" onclick="openUrl('https://www.youtube.com/watch?v=qFdoMMR-7fc')">
+            <div class="dot"></div>
+            <div><div><strong>Friends — Chase Atlantic</strong></div><small>abrir no YouTube</small></div>
+          </div>
+
+          <div class="song" onclick="openUrl('https://www.youtube.com/results?search_query=take+me+back+song')">
+            <div class="dot"></div>
+            <div><div><strong>Take Me Back</strong></div><small>pesquisar no YouTube</small></div>
+          </div>
+
+          <div class="song" onclick="openUrl('https://www.youtube.com/watch?v=DnGdoEa1tPg')">
+            <div class="dot"></div>
+            <div><div><strong>Lonely Day — System Of A Down</strong></div><small>abrir no YouTube</small></div>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <div class="mini-title">Pequenas frases</div>
+        <div class="short-lines">
+          <div class="quote">"Você me encontra nos lugares que eu nem sabia que existiam."</div>
+          <div class="quote">"Segura minha mão — eu seguro o seu mundo."</div>
+          <div class="quote">"Entre as aranhas e os corações, eu escolho você."</div>
+        </div>
+      </div>
+
+      <div style="margin-top:auto;display:flex;gap:8px;align-items:center;justify-content:space-between">
+        <button class="btn ghost" onclick="downloadCard()">Salvar carta (PDF/Print)</button>
+        <button class="btn" onclick="surpriseAriane()">Enviar surpresa</button>
+      </div>
+
+    </aside>
+  </div>
+
+<script>
+  /* ========== Floating shapes generation ========== */
+  const layer = document.getElementById('floatLayer');
+  function rand(min,max){return Math.random()*(max-min)+min}
+  function createHeart(x,y,size,delay,duration,angle){
+    const el = document.createElement('div'); el.className='heart';
+    el.style.left = x+'%'; el.style.top = y+'%'; el.style.width=size+'px'; el.style.height=size+'px';
+    el.style.transform='translate(-50%,-50%) rotate('+angle+'deg)'; el.style.animation=`floaty ${duration}s ease-in-out ${delay}s infinite`;
+    el.innerHTML = `<svg viewBox="0 0 32 29" width="${size}" height="${size}" aria-hidden="true"><path d="M23.6 2.2c-2.7 0-5 1.8-6 3.6-1-1.8-3.3-3.6-6-3.6C6.7 2.2 2 6 2 11.4 2 18.8 14.4 27 16 27c1.6 0 14-8.2 14-15.6 0-5.4-4.7-9.2-6.4-9.2z" fill="#a12b3a"/></svg>`;
+    layer.appendChild(el);
+  }
+  function createSpider(x,y,size,delay,duration,angle){
+    const el = document.createElement('div'); el.className='spider';
+    el.style.left = x+'%'; el.style.top = y+'%'; el.style.width=size+'px'; el.style.height=size+'px';
+    el.style.transform='translate(-50%,-50%) rotate('+angle+'deg)'; el.style.animation=`driftRight ${duration}s ease-in-out ${delay}s infinite`;
+    el.innerHTML = `<svg viewBox="0 0 64 64" width="${size}" height="${size}" aria-hidden="true"><g fill="none" stroke="#f4e9f0" stroke-width="1.2"><circle cx="32" cy="28" r="8" fill="#0b0b0b" opacity="0.9"/><path d="M32 4 L32 20" stroke="#f0e9f0" stroke-width="1"/><path d="M32 36 L32 60" stroke="#4a1e2b"/><path d="M10 18 L24 26" stroke="#bfa1a9"/><path d="M54 18 L40 26" stroke="#bfa1a9"/><path d="M10 38 L24 30" stroke="#bfa1a9"/><path d="M54 38 L40 30" stroke="#bfa1a9"/></g></svg>`;
+    layer.appendChild(el);
+  }
+  for(let i=0;i<10;i++) createHeart(rand(5,95), rand(10,85), rand(18,44), rand(0,6).toFixed(2), rand(6,16).toFixed(2), rand(-20,20).toFixed(0));
+  for(let i=0;i<6;i++) createSpider(rand(5,95), rand(10,85), rand(22,48), rand(0,6).toFixed(2), rand(8,18).toFixed(2), rand(-30,30).toFixed(0));
+
+  /* ========== YouTube player control (simple) ========= */
+  const ytFrame = document.getElementById('ytMain');
+  const playBtn = document.getElementById('playBtn');
+  const openVideo = document.getElementById('openVideo');
+  let playing = false;
+
+  // Play/pause by reloading iframe with autoplay param (simple approach)
+  playBtn.addEventListener('click', ()=>{
+    if(!playing){
+      // attempt to play with autoplay; browsers may block autoplay with sound.
+      ytFrame.src = 'https://www.youtube.com/embed/aOkiG53ituQ?autoplay=1&rel=0';
+      playBtn.textContent = '⏸ Pausar';
+      playing = true;
+    } else {
+      // stop by removing autoplay param (reload)
+      ytFrame.src = 'https://www.youtube.com/embed/aOkiG53ituQ?rel=0';
+      playBtn.textContent = '▶ Tocar / Pausar';
+      playing = false;
+    }
+  });
+  openVideo.addEventListener('click', ()=> window.open('https://www.youtube.com/watch?v=aOkiG53ituQ','_blank'));
+
+  /* ========== Open direct URLs for song buttons ========= */
+  function openUrl(url){
+    window.open(url,'_blank');
+  }
+
+  /* ========== Download (print) fallback ========== */
+  function downloadCard(){
+    alert('Para salvar como imagem/PDF: pressione Ctrl+P (ou Cmd+P no Mac) e escolha "Salvar como PDF". Se quiser, eu posso incluir um botão que gera PNG usando html2canvas.');
+  }
+
+  function surpriseAriane(){
+    const overlay = document.createElement('div');
+    overlay.style.position='fixed'; overlay.style.inset=0; overlay.style.zIndex=9999;
+    overlay.style.display='grid'; overlay.style.placeItems='center';
+    overlay.style.background='linear-gradient(180deg, rgba(11,3,16,0.6), rgba(43,11,35,0.8))';
+    overlay.innerHTML = `<div style="text-align:center;color:#fff;padding:24px;border-radius:12px;backdrop-filter:blur(6px)"><h2 style="font-family:Great Vibes, cursive;font-size:44px;margin-bottom:8px">Ariane</h2><p style="margin-bottom:12px">Marcelo te ama. 😶‍🌫️</p><button id="closeSurprise" style="padding:10px 16px;border-radius:10px;border:none;background:#a12b3a;color:#fff;font-weight:600">Fechar</button></div>`;
+    document.body.appendChild(overlay);
+    document.getElementById('closeSurprise').addEventListener('click', ()=>overlay.remove());
+  }
+
+  document.addEventListener('keydown', (e)=>{
+    if(e.key === ' '){ e.preventDefault(); playBtn.click(); }
+    else if(e.key.toLowerCase() === 'm'){ openVideo.click(); }
+  });
+</script>
+</body>
+</html>
